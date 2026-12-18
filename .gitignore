@@ -1,6 +1,10 @@
-__pycache__/
-*.pyc
-.pytest_cache/
-data/
 *.ged
-narrative_report.txt
+*.pyc
+.env
+.env.*
+.pytest_cache/
+.venv/
+__pycache__/
+data/
+dist/*.tmp
+narrative_report.txtnode_modules/
